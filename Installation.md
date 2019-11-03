@@ -2,7 +2,7 @@ Target system: x64 Windows 10
 
 To install the app, you must have Developer Mode enabled in your system settings.
 
-1. Download the zip package from the Release page on the master branch.
+1. Download the latest zip package from the [Release page](https://github.com/MarissaB/DM-Suite/releases).
 2. Unzip the files.
 4. Right-click the certificate file (.cer) and select "Install certificate".
 5. Right-click the "Install.ps1" Powershell script and select "Run with Powershell".
