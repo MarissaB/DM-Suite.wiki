@@ -12,7 +12,7 @@ Here's my general listing of modules as a rough road map. Note that being "DONE"
 
 * Tavern Menu - DONE: [User Guide](https://github.com/MarissaB/DM-Suite/wiki/%F0%9F%8D%96-Tavern-Menu-Module-User-Guide)
 * Loot Tables - PLANNING
-* Initiative Tracker - PLANNING
+* Initiative Tracker - STARTED
 * Characters & Spells - NOT STARTED
 * Enemy Compendium - NOT STARTED
 * Encounter Builder - NOT STARTED
